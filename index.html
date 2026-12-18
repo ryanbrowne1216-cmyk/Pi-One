@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pione for Android – Download APK</title>
+<meta name="description" content="Download the Pione APK for Android.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fffaf5;
+  --ink:#2b0a10;
+  --muted:#6e5057;
+  --red:#e5201d;
+  --orange:#ff7a00;
+  --yellow:#ffd21f;
+  --line:#f0dcd0;
+  --font:"Bricolage Grotesque","Hind Siliguri",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+
+header{display:flex;align-items:center;gap:.6rem;padding:1.2rem clamp(1.2rem,5vw,4rem)}
+header img{width:34px;height:34px}
+header span{font-weight:800;font-size:1.25rem;letter-spacing:-.01em}
+
+.hero{
+  display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:2rem;
+  padding:clamp(1rem,4vw,3rem) clamp(1.2rem,5vw,4rem) 4rem;max-width:1200px;margin:0 auto;
+}
+h1{font-size:clamp(2.8rem,8vw,6rem);line-height:.98;letter-spacing:-.04em;font-weight:800;margin-bottom:1.2rem}
+.lead{font-size:1.15rem;color:var(--muted);max-width:30em;margin-bottom:2rem}
+
+.btn{
+  display:inline-flex;align-items:center;gap:.8rem;
+  background:linear-gradient(135deg,var(--red),var(--orange));color:#fff;text-decoration:none;
+  font-weight:600;font-size:1.15rem;padding:1.05rem 1.8rem;border-radius:999px;
+  box-shadow:0 10px 30px -10px rgba(229,32,29,.6);
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 34px -10px rgba(229,32,29,.7)}
+.btn:active{transform:translateY(0)}
+.btn svg{width:22px;height:22px}
+.meta{margin-top:1rem;color:var(--muted);font-size:.95rem}
+
+.art{position:relative;display:grid;place-items:center}
+.art::before{
+  content:"";position:absolute;width:88%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#ffe9a8,#ffd9c2 55%,transparent 72%);
+}
+.art img{position:relative;width:min(100%,460px);height:auto;filter:drop-shadow(0 24px 30px rgba(180,20,20,.28))}
+
+section{max-width:1200px;margin:0 auto;padding:3rem clamp(1.2rem,5vw,4rem);border-top:1px solid var(--line)}
+h2{font-size:1.8rem;letter-spacing:-.02em;margin-bottom:1.4rem}
+ol{display:grid;gap:1rem;max-width:40rem;padding-left:1.4rem}
+ol li::marker{color:var(--red);font-weight:800}
+.note{margin-top:1.5rem;max-width:40rem;padding:1rem 1.2rem;border-left:4px solid var(--yellow);background:#fff3cf;border-radius:0 10px 10px 0;font-size:.97rem}
+
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 2rem;max-width:44rem}
+dt{color:var(--muted)}
+dd{word-break:break-all}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem}
+
+footer{padding:2rem clamp(1.2rem,5vw,4rem) 3rem;text-align:center;color:var(--muted);font-size:.9rem}
+
+@media (max-width:800px){
+  .hero{grid-template-columns:1fr}
+  .art{order:-1;max-width:300px;margin:0 auto}
+  dl{grid-template-columns:1fr;gap:.1rem}
+  dd{margin-bottom:.8rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="">
+  <span>Pione</span>
+</header>
+
+<main>
+  <div class="hero">
+    <div>
+      <h1>Get Pione for Android</h1>
+      <p class="lead">Download the APK and install it directly on your phone. No Play Store needed.</p>
+      <a class="btn" href="pione.apk" download="pione.apk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+        Download APK
+      </a>
+      <p class="meta">Android 5.0 or newer &middot; 20.8 MB</p>
+    </div>
+    <div class="art"><img src="logo.png" alt="Pione logo"></div>
+  </div>
+
+  <section id="install">
+    <h2>How to install</h2>
+    <ol>
+      <li>Tap <strong>Download APK</strong> and wait for the file to finish downloading.</li>
+      <li>Open the downloaded <code>pione.apk</code> from your notification bar or the Downloads folder.</li>
+      <li>If Android asks, tap <strong>Settings</strong> and allow installs from this browser or file manager.</li>
+      <li>Go back and tap <strong>Install</strong>, then <strong>Open</strong>.</li>
+    </ol>
+    <p class="note">Only install APK files from sources you trust. Compare the checksum below with your downloaded file if you want to confirm it is unchanged.</p>
+  </section>
+
+  <section id="details">
+    <h2>File details</h2>
+    <dl>
+      <dt>File name</dt><dd>pione.apk</dd>
+      <dt>Size</dt><dd>20.8 MB (21,785,436 bytes)</dd>
+      <dt>SHA-256</dt><dd><code>b7962e3095487871e981ac9bc6dc93610d6f49df8c0d117c1cb533664d0939a7</code></dd>
+    </dl>
+  </section>
+</main>
+
+<footer>&copy; Pione</footer>
+
+</body>
+</html>
